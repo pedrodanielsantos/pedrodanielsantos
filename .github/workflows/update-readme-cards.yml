@@ -28,7 +28,7 @@ jobs:
           card: top-langs
           options: username=pedrodanielsantos&theme=dark&hide_title=true&card_width=475
           path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.STATS_PAT }}
 
       - name: Commit cards
         run: |
